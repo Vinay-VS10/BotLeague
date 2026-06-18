@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+body {
+  background: #050505;
+  color: white;
+  font-family: Inter, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.section-title {
+  @apply text-4xl font-bold uppercase;
+}
+
+.primary-btn {
+  @apply px-6 py-3 bg-red-500 hover:bg-red-600 transition rounded;
+}
